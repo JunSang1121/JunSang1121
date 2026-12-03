@@ -26,7 +26,8 @@ Google Developer Student Clubs 2기<br>
 &#8594; ***Skills(DO)***&nbsp;:&nbsp; Github Actions<img src="https://github.com/user-attachments/assets/5efa4106-c2ee-40c0-932e-afec9126fa1c" width="82%" />
 
 
-- **[Data Analysis](https://github.com/JunSang1121/Data_Crawling_Sentiment-Analysis)**&nbsp;(2021) <br>
+**-[Term Project]
+<br>● &nbsp;**[Data Analysis](https://github.com/JunSang1121/Data_Crawling_Sentiment-Analysis)&nbsp;(2021) <br>
 : 데이터 분석 및 감성분석 <br>
 &#8594; ***role***&nbsp;:&nbsp;&nbsp;`BackEnd` <br>
 &#8594; ***Skills(BE)***&nbsp;:&nbsp;&nbsp;python <br>
