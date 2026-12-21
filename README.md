@@ -23,7 +23,7 @@ Google Developer Student Clubs 2기<br>
 : AI 오픽 모의고사 및 말하기 피드백 서비스 <br>
 &#8594; ***role***&nbsp;:&nbsp;&nbsp;`BackEnd`, `FrontEnd` <br>
 &#8594; ***Skills(BE)***&nbsp;:&nbsp;&nbsp;Spring Boot, Java&nbsp;&nbsp;**|**&nbsp;&nbsp;MySQL <br>
-&#8594; ***Skills(FE)***&nbsp;:&nbsp;&nbsp;React, JavaScript, Vite
+&#8594; ***Skills(FE)***&nbsp;:&nbsp;&nbsp;React, JavaScript, Vite <br><img src="https://github.com/user-attachments/assets/a8f0cf68-fb33-49c6-81b7-3d15c3cb944a" width="54%" />
 
 - **[Dev Race](https://github.com/Dev-Race/DevRace-backend)**&nbsp;(2024) <br>
 : 실시간 코딩 경쟁 및 채팅 서비스 <br>
